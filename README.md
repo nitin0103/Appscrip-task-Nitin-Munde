@@ -107,7 +107,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/vinodwagh07/Appscrip-task-Nitin.Munde.git
+git clone https://github.com/nitin0103/Appscrip-task-Nitin-Munde.git
 ```
 
 Install dependencies:
