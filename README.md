@@ -11,7 +11,7 @@ The project focuses on **performance, accessibility, responsiveness, SEO best pr
 https://appscrip-task-nitin-munde.vercel.app/
 
 🔗 **GitHub Repository:**  
-https://github.com/vinodwagh07/Appscrip-task-Nitin-Munde
+https://github.com/nitin0103/Appscrip-task-Nitin-Munde
 
 
 
