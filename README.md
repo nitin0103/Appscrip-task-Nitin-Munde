@@ -8,10 +8,10 @@ The project focuses on **performance, accessibility, responsiveness, SEO best pr
 ## 🚀 Live Demo
 
 🔗 **Deployed URL:**  
-https://appscrip-task-vinod-wagh.vercel.app/
+https://appscrip-task-nitin-munde.vercel.app/
 
 🔗 **GitHub Repository:**  
-https://github.com/vinodwagh07/Appscrip-task-Vinod-Wagh
+https://github.com/vinodwagh07/Appscrip-task-Nitin-Munde
 
 
 
@@ -107,7 +107,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/vinodwagh07/Appscrip-task-Vinod-Wagh.git
+git clone https://github.com/vinodwagh07/Appscrip-task-Nitin.Munde.git
 ```
 
 Install dependencies:
